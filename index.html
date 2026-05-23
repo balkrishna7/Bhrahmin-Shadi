@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brahman Shaadi | Premium Brahman Matrimony</title>
+  <meta name="description" content="Premium Brahman matrimony website with curated profiles, family-first introductions, safety guidance, and membership payment flow.">
+  <meta name="theme-color" content="#7a1f35">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <div class="top-strip">
+      <div class="container top-strip__inner">
+        <span>Premium Brahman matrimony for serious families</span>
+        <span>Privacy-first introductions with safety guidance</span>
+      </div>
+    </div>
+
+    <header class="site-header" id="home">
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Brahman Shaadi home">
+          <img src="logo.svg" alt="Brahman Shaadi logo">
+          <span>
+            <strong>Brahman Shaadi</strong>
+            <small>Curated. Private. Family-first.</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="#search">Search</a>
+          <a href="#matches">Matches</a>
+          <a href="#chat">Chat</a>
+          <a href="#safety">Safety</a>
+          <a href="#plans">Plans</a>
+          <a href="#payment">Payment</a>
+          <a href="#register">Register</a>
+          <a class="button button--small" href="#register">Join Free</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="search">
+        <div class="hero__backdrop" aria-hidden="true"></div>
+        <div class="container hero__grid">
+          <div class="hero__content" data-reveal>
+            <div class="hero-logo">
+              <img src="logo.svg" alt="" aria-hidden="true">
+              <span>Premium Brahman Matrimony</span>
+            </div>
+            <p class="eyebrow">Premium Community Matrimony</p>
+            <h1>Brahman Shaadi</h1>
+            <p class="hero__lead">
+              A refined matrimony platform for Brahman families who want curated profiles,
+              private introductions, and a relationship desk that handles every step with dignity.
+            </p>
+
+            <div class="hero__trust">
+              <span><strong>Curated</strong> profile discovery</span>
+              <span><strong>Private</strong> interest requests</span>
+              <span><strong>Secure</strong> payment consent</span>
+            </div>
+          </div>
+
+          <form class="match-search" id="matchSearchForm" data-reveal>
+            <div class="form-heading">
+              <p class="eyebrow">Find Your Match</p>
+              <h2>Start with the right filters.</h2>
+            </div>
+
+            <div class="field-grid">
+              <label>
+                <span>Looking for</span>
+                <select name="lookingFor">
+                  <option value="Any">Bride or Groom</option>
+                  <option value="Bride">Bride</option>
+                  <option value="Groom">Groom</option>
+                </select>
+              </label>
+              <label>
+                <span>Community</span>
+                <select name="community">
+                  <option value="Any">Any Brahman community</option>
+                  <option value="Kanyakubja Brahmin">Kanyakubja Brahmin</option>
+                  <option value="Saryuparin Brahmin">Saryuparin Brahmin</option>
+                  <option value="Maithil Brahmin">Maithil Brahmin</option>
+                  <option value="Gaur Brahmin">Gaur Brahmin</option>
+                  <option value="Iyer Brahmin">Iyer Brahmin</option>
+                  <option value="Iyengar Brahmin">Iyengar Brahmin</option>
+                </select>
+              </label>
+              <label>
+                <span>Min age</span>
+                <select name="minAge">
+                  <option value="21">21</option>
+                  <option value="24">24</option>
+                  <option value="27">27</option>
+                  <option value="30">30</option>
+                </select>
+              </label>
+              <label>
+                <span>Max age</span>
+                <select name="maxAge">
+                  <option value="34">34</option>
+                  <option value="37">37</option>
+                  <option value="40">40</option>
+                  <option value="45">45</option>
+                </select>
+              </label>
+              <label>
+                <span>Location</span>
+                <select name="location">
+                  <option value="Any">Any location</option>
+                  <option value="Delhi NCR">Delhi NCR</option>
+                  <option value="Lucknow">Lucknow</option>
+                  <option value="Prayagraj">Prayagraj</option>
+                  <option value="Mumbai">Mumbai</option>
+                  <option value="Bengaluru">Bengaluru</option>
+                  <option value="Pune">Pune</option>
+                </select>
+              </label>
+              <label>
+                <span>Education</span>
+                <select name="education">
+                  <option value="Any">Any education</option>
+                  <option value="MBA">MBA</option>
+                  <option value="B.Tech">B.Tech</option>
+                  <option value="CA">CA</option>
+                  <option value="Doctor">Doctor</option>
+                  <option value="Masters">Masters</option>
+                </select>
+              </label>
+            </div>
+
+            <button class="button" type="submit">Show Premium Matches</button>
+            <p class="search-note" id="searchNote">Curated sample profiles are shown below.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section--intro">
+        <div class="container intro-grid">
+          <div class="intro-media" data-reveal>
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1300&q=85" alt="Elegant wedding couple walking after their ceremony">
+          </div>
+          <div class="intro-copy" data-reveal>
+            <p class="eyebrow">Premium Matchmaking Desk</p>
+            <h2>Designed for families who value sanskar, privacy, and serious intent.</h2>
+            <p>
+              Brahman Shaadi combines modern profile discovery with a concierge-style relationship desk.
+              Every introduction is handled with profile quality, family context, and respectful communication at the centre.
+            </p>
+            <div class="feature-list">
+              <span>Profile review before introductions</span>
+              <span>Private photo sharing controls</span>
+              <span>Assisted shortlisting for busy families</span>
+              <span>Dedicated support through each conversation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--safety" id="safety">
+        <div class="container safety-grid">
+          <div class="safety-copy" data-reveal>
+            <p class="eyebrow">Safety &amp; Fraud Disclaimer</p>
+            <h2>Connect carefully. Verify independently.</h2>
+            <p>
+              Brahman Shaadi facilitates introductions only. Profile details and conversations may be submitted
+              by members or their families and should be independently verified before meetings, engagement,
+              marriage decisions, or sharing personal documents.
+            </p>
+            <p>
+              A profile listing, interest request, or chat access is not a guarantee of identity, marital status,
+              employment, family background, financial standing, or genuine intent.
+            </p>
+            <a class="button button--ghost" href="https://www.cybercrime.gov.in/" target="_blank" rel="noreferrer">Report Cyber Fraud</a>
+          </div>
+
+          <div class="safety-list" data-reveal>
+            <article>
+              <strong>Never transfer personal money</strong>
+              <span>Do not send loans, gifts, travel money, emergency funds, or investment payments to a match.</span>
+            </article>
+            <article>
+              <strong>Keep payment credentials private</strong>
+              <span>Never share OTP, UPI PIN, CVV, card PIN, bank password, or screen-sharing access.</span>
+            </article>
+            <article>
+              <strong>Verify before meeting</strong>
+              <span>Confirm identity, family involvement, education, employment, and marital status independently.</span>
+            </article>
+            <article>
+              <strong>Pay only through secure checkout</strong>
+              <span>Membership payments must use website checkout only, never a match's private payment request.</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="matches">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Featured Profiles</p>
+            <h2>Curated and thoughtfully presented.</h2>
+            <p>Browse premium sample profiles with family, education, profession, and location details.</p>
+          </div>
+
+          <div class="match-toolbar" data-reveal>
+            <span id="matchCount">0 premium matches</span>
+            <button class="button button--ghost button--small" type="button" id="resetSearchBtn">Reset Filters</button>
+          </div>
+
+          <div class="profile-grid" id="profileGrid" aria-live="polite"></div>
+          <p class="form-status" id="matchStatus" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="section section--chat" id="chat">
+        <div class="container chat-grid">
+          <div class="chat-copy" data-reveal>
+            <p class="eyebrow">Secure Match Chat</p>
+            <h2>Chat opens only after mutual approval.</h2>
+            <p>
+              Select a profile to see chat availability. Direct messaging is kept locked until both members
+              approve the connection and member identity checks are completed.
+            </p>
+          </div>
+          <div class="chat-panel" data-reveal>
+            <div class="chat-header">
+              <div>
+                <p>Selected connection</p>
+                <h3 id="chatProfileName">No match selected</h3>
+              </div>
+              <span class="chat-lock" id="chatLockBadge">Locked</span>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+              <p>Choose a featured profile and select <strong>Chat After Match</strong>.</p>
+            </div>
+            <form class="chat-form" id="chatForm">
+              <input type="text" id="chatInput" placeholder="Chat unlocks after mutual match approval" disabled>
+              <button class="button button--small" id="chatSendBtn" type="submit" disabled>Send</button>
+            </form>
+            <p class="form-status" id="chatStatus" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--process">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">How It Works</p>
+            <h2>A dignified process from registration to family meeting.</h2>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-step" data-reveal>
+              <span>01</span>
+              <h3>Create Profile</h3>
+              <p>Submit biodata, education, profession, family details, and partner preferences.</p>
+            </article>
+            <article class="process-step" data-reveal>
+              <span>02</span>
+              <h3>Verify Details</h3>
+              <p>The desk reviews profile quality and contact authenticity before introductions.</p>
+            </article>
+            <article class="process-step" data-reveal>
+              <span>03</span>
+              <h3>Receive Shortlists</h3>
+              <p>Get curated matches based on community, values, lifestyle, and education.</p>
+            </article>
+            <article class="process-step" data-reveal>
+              <span>04</span>
+              <h3>Connect Families</h3>
+              <p>Move from private interest to respectful family conversations with assisted coordination.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="plans">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Membership Plans</p>
+            <h2>Choose support that matches your family's pace.</h2>
+          </div>
+
+          <div class="plan-grid">
+            <article class="plan-card" data-plan-card="essential" data-reveal>
+              <p>Essential</p>
+              <h3>Free</h3>
+              <span>Profile listing and basic discovery</span>
+              <ul>
+                <li>Create profile request</li>
+                <li>Basic search access</li>
+                <li>Limited interest requests</li>
+              </ul>
+              <button class="button button--ghost" type="button" data-select-plan="essential">Start Free</button>
+            </article>
+
+            <article class="plan-card plan-card--featured" data-plan-card="premium" data-reveal>
+              <p>Premium</p>
+              <h3>Rs. 4,999</h3>
+              <span>Priority matches with privacy controls</span>
+              <ul>
+                <li>Advanced profile filters</li>
+                <li>Photo and contact privacy</li>
+                <li>Weekly curated shortlists</li>
+              </ul>
+              <button class="button" type="button" data-select-plan="premium">Pay Premium</button>
+            </article>
+
+            <article class="plan-card" data-plan-card="concierge" data-reveal>
+              <p>Concierge</p>
+              <h3>Rs. 14,999</h3>
+              <span>Assisted matchmaking for families</span>
+              <ul>
+                <li>Dedicated relationship manager</li>
+                <li>Family introduction coordination</li>
+                <li>High-intent profile curation</li>
+              </ul>
+              <button class="button button--ghost" type="button" data-select-plan="concierge">Pay Concierge</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--payment" id="payment">
+        <div class="container payment-grid">
+          <div class="payment-copy" data-reveal>
+            <p class="eyebrow">Secure Payment System</p>
+            <h2>Membership payment with Razorpay-ready checkout.</h2>
+            <p>
+              Select a plan and proceed with UPI, card, netbanking, or wallet after secure live checkout is enabled.
+              No charge is made until the verified payment window opens.
+            </p>
+            <div class="payment-badges">
+              <span>UPI</span>
+              <span>Cards</span>
+              <span>Netbanking</span>
+              <span>Wallets</span>
+            </div>
+          </div>
+
+          <div class="payment-panel" data-reveal>
+            <div class="payment-panel__header">
+              <img src="logo.svg" alt="" aria-hidden="true">
+              <div>
+                <p>Selected plan</p>
+                <h3 id="selectedPlanName">Premium</h3>
+              </div>
+            </div>
+            <div class="payment-amount">
+              <span id="selectedPlanPrice">Rs. 4,999</span>
+              <small>One-time membership activation</small>
+            </div>
+            <div class="upi-box">
+              <strong>Secure checkout status</strong>
+              <span id="checkoutStatusText">Checking payment availability...</span>
+            </div>
+            <label class="consent-row payment-consent">
+              <input type="checkbox" id="paymentSafetyConsent">
+              <span>I have read the fraud safety notice and will not transfer money to any profile personally.</span>
+            </label>
+            <button class="button" type="button" id="payNowBtn">Pay &amp; Activate Membership</button>
+            <p class="form-status" id="paymentStatus" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--stories">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Story Preview</p>
+            <h2>A future home for real, consented member stories.</h2>
+          </div>
+
+          <div class="story-grid">
+            <article class="story-card" data-reveal>
+              <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85" alt="A smiling wedding couple during a ceremony">
+              <h3>Shared Values</h3>
+              <p>Sample layout: publish only genuine stories after both members provide consent.</p>
+            </article>
+            <article class="story-card" data-reveal>
+              <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85" alt="Wedding couple holding hands">
+              <h3>Private Introductions</h3>
+              <p>Sample layout: verified testimonials can appear here after the service launches.</p>
+            </article>
+            <article class="story-card" data-reveal>
+              <img src="https://images.unsplash.com/photo-1509927083803-4bd519298ac4?auto=format&fit=crop&w=900&q=85" alt="Traditional wedding celebration with flowers">
+              <h3>Family First</h3>
+              <p>Sample layout: no member outcome is represented until independently confirmed.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--register" id="register">
+        <div class="container register-grid">
+          <div class="register-copy" data-reveal>
+            <p class="eyebrow">Register Interest</p>
+            <h2>Let the relationship desk prepare your first shortlist.</h2>
+            <p>
+              Share the essentials and our team will help you begin with suitable Brahman profiles,
+              privacy-aware communication, and clear next steps.
+            </p>
+            <div class="contact-options">
+              <a href="#payment">Choose a membership plan</a>
+              <a href="#register">Send a private profile request</a>
+            </div>
+          </div>
+
+          <form class="register-form" id="registerForm" data-reveal>
+            <label>
+              <span>Full name</span>
+              <input type="text" name="fullName" placeholder="Your full name" required>
+            </label>
+            <label>
+              <span>Email address</span>
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </label>
+            <label>
+              <span>Phone number</span>
+              <input type="tel" name="phone" placeholder="+91" required>
+            </label>
+            <label>
+              <span>Profile for</span>
+              <select name="profileFor" required>
+                <option value="">Select</option>
+                <option value="Self">Self</option>
+                <option value="Son">Son</option>
+                <option value="Daughter">Daughter</option>
+                <option value="Sibling">Sibling</option>
+                <option value="Relative">Relative</option>
+              </select>
+            </label>
+            <label>
+              <span>Preferred community</span>
+              <select name="community" required>
+                <option value="">Select community</option>
+                <option value="Any Brahman community">Any Brahman community</option>
+                <option value="Kanyakubja Brahmin">Kanyakubja Brahmin</option>
+                <option value="Saryuparin Brahmin">Saryuparin Brahmin</option>
+                <option value="Maithil Brahmin">Maithil Brahmin</option>
+                <option value="Gaur Brahmin">Gaur Brahmin</option>
+                <option value="Iyer Brahmin">Iyer Brahmin</option>
+                <option value="Iyengar Brahmin">Iyengar Brahmin</option>
+              </select>
+            </label>
+            <label>
+              <span>City</span>
+              <input type="text" name="city" placeholder="City / State" required>
+            </label>
+            <label class="full-span">
+              <span>Interested profile (optional)</span>
+              <input type="text" id="profileInterest" name="profileInterest" placeholder="Filled when you request a featured profile">
+            </label>
+            <label class="full-span">
+              <span>Partner preferences</span>
+              <textarea name="message" rows="5" placeholder="Age, location, education, family expectations" required></textarea>
+            </label>
+            <label class="consent-row full-span">
+              <input type="checkbox" name="safetyConsent" required>
+              <span>I have read the Safety &amp; Fraud Disclaimer and understand that profile details must be independently verified.</span>
+            </label>
+            <button class="button full-span" type="submit">Request Matchmaking Call</button>
+            <p class="form-status full-span" id="registerStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand--footer" href="#home">
+            <img src="logo.svg" alt="Brahman Shaadi logo">
+            <span>
+              <strong>Brahman Shaadi</strong>
+              <small>Premium Brahman Matrimony</small>
+            </span>
+          </a>
+          <p>
+            A professional matrimony experience for curated Brahman profiles,
+            private introductions, and family-first matchmaking.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#search">Search</a>
+          <a href="#matches">Matches</a>
+          <a href="#chat">Chat</a>
+          <a href="#safety">Safety</a>
+          <a href="#plans">Plans</a>
+          <a href="#payment">Payment</a>
+          <a href="#register">Register</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

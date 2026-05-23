@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Brahman Shaadi Logo</title>
+  <desc id="desc">Premium monogram logo for Brahman Shaadi matrimony.</desc>
+  <defs>
+    <linearGradient id="ruby" x1="96" y1="80" x2="416" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a8324c"/>
+      <stop offset="0.52" stop-color="#7a1f35"/>
+      <stop offset="1" stop-color="#4c1020"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="112" y1="80" x2="404" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe2a4"/>
+      <stop offset="0.48" stop-color="#d89b2b"/>
+      <stop offset="1" stop-color="#9a6417"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#461c14" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="92" fill="#fff9f0"/>
+  <g filter="url(#shadow)">
+    <circle cx="256" cy="256" r="186" fill="url(#ruby)"/>
+    <circle cx="256" cy="256" r="157" fill="none" stroke="url(#gold)" stroke-width="10"/>
+    <circle cx="256" cy="256" r="128" fill="rgba(255,255,255,0.08)" stroke="rgba(255,226,164,0.28)" stroke-width="2"/>
+  </g>
+  <path d="M256 112c27 45 68 68 123 70-38 39-52 84-43 136-47-23-94-23-141 0 9-52-5-97-43-136 55-2 96-25 124-70Z" fill="url(#gold)" opacity="0.95"/>
+  <path d="M189 244c36-19 55-48 67-88 12 40 31 69 67 88-34 16-55 43-67 80-12-37-33-64-67-80Z" fill="#fffaf4" opacity="0.94"/>
+  <text x="256" y="342" text-anchor="middle" fill="#fffaf4" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" letter-spacing="-4">BS</text>
+  <path d="M162 371h188" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+</svg>
